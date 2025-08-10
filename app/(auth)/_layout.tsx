@@ -27,7 +27,7 @@ export default function _Layout() {
   }, []);
 
   useEffect(() => {
-    if (isAuthenticated === false && isMounted.current) {
+    if (isAuthenticated === false ) {
       router.replace("/(auth)/SignIn");
     }
   }, [isAuthenticated, router]);

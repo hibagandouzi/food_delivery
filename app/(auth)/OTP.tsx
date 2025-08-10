@@ -78,7 +78,7 @@ export default function OTP() {
   return (
     <View className="flex-6 bg-white px-6 justify-center">
       {/* Title */}
-      <Text className="text-2xl font-bold text-center mt-10ç text-gray-800">
+      <Text className="text-2xl font-bold text-center mt-10 text-gray-800">
         OTP Verification
       </Text>
       <Text className="text-center text-gray-500 mb-8">
