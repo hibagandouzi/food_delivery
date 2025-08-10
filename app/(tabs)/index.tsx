@@ -1,7 +1,8 @@
 import {SafeAreaView} from "react-native-safe-area-context";
-import { FlatList, Image, Pressable, ScrollView, Text, TouchableOpacity, View} from "react-native";
+import { Button,FlatList, Image, Pressable, ScrollView, Text, TouchableOpacity, View} from "react-native";
 import React, {Fragment} from "react";
 import cn from "clsx";
+import * as Sentry from '@sentry/react-native'
 
 
 
@@ -64,6 +65,9 @@ export default function Index() {
 
             <CartButton/>
         </View>
+              )}
+              ListFooterComponent={()=>(
+                <Button title='Try!' onPress={ () => { Sentry.captureException(new Error('First error')) }}/>
               )}
 
           />
